@@ -1,0 +1,8 @@
+studio/node_modules/
+base/log/*
+base/tmp/*
+base/storage/*
+!base/log/.keep
+!base/tmp/.keep
+!base/storage/.keep
+base/public/uploads/

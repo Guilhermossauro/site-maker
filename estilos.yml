@@ -1,0 +1,350 @@
+# Estilos prontos para escolher ao criar um site (Studio, linha de comando ou MCP).
+# Cada estilo troca cores, fontes (títulos e texto, ver base/config/fontes.yml), o formato dos cantos e, se tiver,
+# o fundo animado da capa ("fundo", ver base/config/efeitos.yml). "modelo" = manter o visual do modelo escolhido.
+# Atenção: o texto dos botões usa a cor de fundo, então "primaria" precisa contrastar com "fundo".
+classico:
+  nome: Clássico
+  descricao: Azul-marinho e dourado com títulos serifados. Passa confiança.
+  cores:
+    primaria: "#1f3a5f"
+    secundaria: "#c9a227"
+    fundo: "#fbfaf7"
+    texto: "#1b2430"
+  fontes:
+    titulos: Georgia, 'Times New Roman', serif
+  cantos: suaves
+moderno:
+  nome: Moderno
+  descricao: Índigo e azul-claro, fonte limpa e cantos bem arredondados.
+  cores:
+    primaria: "#4f46e5"
+    secundaria: "#22d3ee"
+    fundo: "#f8fafc"
+    texto: "#0f172a"
+  fontes:
+    titulos: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif
+  cantos: redondos
+elegante:
+  nome: Elegante
+  descricao: Preto, bege e títulos finos. Bom para moda, joias, arquitetura.
+  cores:
+    primaria: "#1a1a1a"
+    secundaria: "#c8a97e"
+    fundo: "#faf8f5"
+    texto: "#151515"
+  fontes:
+    titulos: Didot, 'Bodoni MT', Georgia, serif
+  cantos: retos
+escuro:
+  nome: Escuro
+  descricao: Fundo preto com dourado. Bom para barbearia, bar, estúdio de tatuagem.
+  cores:
+    primaria: "#d4a857"
+    secundaria: "#8b5e3c"
+    fundo: "#141312"
+    texto: "#f2ece4"
+  fontes:
+    titulos: Georgia, 'Times New Roman', serif
+  cantos: suaves
+vibrante:
+  nome: Vibrante
+  descricao: Vermelho e amarelo com títulos fortes. Bom para delivery, academia, promoções.
+  cores:
+    primaria: "#dc2626"
+    secundaria: "#facc15"
+    fundo: "#fffbf5"
+    texto: "#1f1720"
+  fontes:
+    titulos: "'Arial Black', system-ui, sans-serif"
+  cantos: redondos
+natural:
+  nome: Natural
+  descricao: Verde-oliva e terra. Bom para orgânicos, café, bem-estar, pet.
+  cores:
+    primaria: "#3f6212"
+    secundaria: "#d4a373"
+    fundo: "#fbf8f1"
+    texto: "#283618"
+  fontes:
+    titulos: Georgia, 'Times New Roman', serif
+  cantos: suaves
+saude:
+  nome: Saúde
+  descricao: Azul-petróleo e verde-água. Bom para clínica, odontologia, terapias.
+  cores:
+    primaria: "#0e7490"
+    secundaria: "#5eead4"
+    fundo: "#f6fbfc"
+    texto: "#0f2930"
+  fontes:
+    titulos: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif
+  cantos: redondos
+delicado:
+  nome: Delicado
+  descricao: Rosa e vinho com títulos serifados. Bom para confeitaria, estética, festas.
+  cores:
+    primaria: "#9d174d"
+    secundaria: "#f9a8d4"
+    fundo: "#fff7f9"
+    texto: "#3b1d2a"
+  fontes:
+    titulos: Georgia, 'Times New Roman', serif
+  cantos: redondos
+minimalista:
+  nome: Minimalista
+  descricao: Preto e branco, sem enfeites. Bom para portfólio, consultoria, tecnologia.
+  cores:
+    primaria: "#111827"
+    secundaria: "#9ca3af"
+    fundo: "#ffffff"
+    texto: "#111827"
+  fontes:
+    titulos: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif
+  cantos: retos
+editorial:
+  nome: Editorial
+  descricao: Off-white, preto e vermelho com títulos de revista. Para moda, fotografia e marcas autorais.
+  cores:
+    primaria: "#111111"
+    secundaria: "#d7263d"
+    fundo: "#f6f3ee"
+    texto: "#151515"
+  fontes:
+    titulos: "'Bodoni Moda', Didot, Georgia, serif"
+    texto: "'Inter', system-ui, sans-serif"
+  cantos: retos
+  fundo: granulado
+luxo:
+  nome: Luxo
+  descricao: Quase preto com dourado e títulos finos. Joias, hotel boutique, eventos de alto padrão.
+  cores:
+    primaria: "#c9a45c"
+    secundaria: "#8a6d3b"
+    fundo: "#0f0e0c"
+    texto: "#efe9df"
+  fontes:
+    titulos: "'Cormorant Garamond', Georgia, serif"
+    texto: "'Montserrat', system-ui, sans-serif"
+  cantos: retos
+  fundo: eclipse
+startup:
+  nome: Startup
+  descricao: Branco, roxo e rosa com fonte geométrica. Apps, cursos online e serviços digitais.
+  cores:
+    primaria: "#7c3aed"
+    secundaria: "#f472b6"
+    fundo: "#ffffff"
+    texto: "#18181b"
+  fontes:
+    titulos: "'Outfit', system-ui, sans-serif"
+    texto: "'Inter', system-ui, sans-serif"
+  cantos: redondos
+  fundo: malha
+neon:
+  nome: Neon tech
+  descricao: Azul-noite com ciano e lilás. Tecnologia, games e eventos.
+  cores:
+    primaria: "#22d3ee"
+    secundaria: "#a78bfa"
+    fundo: "#0b0f19"
+    texto: "#e5e7eb"
+  fontes:
+    titulos: "'Space Grotesk', system-ui, sans-serif"
+    texto: "'Manrope', system-ui, sans-serif"
+  cantos: suaves
+  fundo: colmeia
+terminal:
+  nome: Terminal
+  descricao: Preto com verde de terminal e letras de código. Programação, hacker, informática.
+  cores:
+    primaria: "#39ff88"
+    secundaria: "#00b3ff"
+    fundo: "#0c0c0c"
+    texto: "#d7ffe4"
+  fontes:
+    titulos: "'Space Mono', monospace"
+    texto: "'JetBrains Mono', monospace"
+  cantos: retos
+  fundo: ascii
+praia:
+  nome: Praia
+  descricao: Areia, azul-petróleo e laranja com letra de pincel. Pousadas, quiosques, surf e açaí.
+  cores:
+    primaria: "#0e7490"
+    secundaria: "#fb923c"
+    fundo: "#fffaf0"
+    texto: "#1f2937"
+  fontes:
+    titulos: "'Pacifico', cursive"
+    texto: "'Nunito', system-ui, sans-serif"
+  cantos: redondos
+  fundo: causticas
+doceria:
+  nome: Doceria
+  descricao: Rosa e framboesa com caligrafia delicada. Confeitaria, bolos e festas.
+  cores:
+    primaria: "#be185d"
+    secundaria: "#f9a8d4"
+    fundo: "#fff5f7"
+    texto: "#3f1d2b"
+  fontes:
+    titulos: "'Dancing Script', cursive"
+    texto: "'Quicksand', system-ui, sans-serif"
+  cantos: redondos
+  fundo: confeitos
+infantil:
+  nome: Infantil
+  descricao: Azul e amarelo com letras fofas. Escolinha, buffet infantil, pet e brinquedos.
+  cores:
+    primaria: "#2563eb"
+    secundaria: "#facc15"
+    fundo: "#fffdf5"
+    texto: "#1e293b"
+  fontes:
+    titulos: "'Fredoka', system-ui, sans-serif"
+    texto: "'Nunito', system-ui, sans-serif"
+  cantos: redondos
+  fundo: bolhas
+esportivo:
+  nome: Esportivo
+  descricao: Preto com amarelo e títulos altos e condensados. Academia, lutas, crossfit.
+  cores:
+    primaria: "#facc15"
+    secundaria: "#ef4444"
+    fundo: "#0f0f10"
+    texto: "#f5f5f5"
+  fontes:
+    titulos: "'Anton', Impact, sans-serif"
+    texto: "'Inter', system-ui, sans-serif"
+  cantos: retos
+  fundo: brasa
+rustico:
+  nome: Rústico
+  descricao: Bege, marrom e verde-sálvia com serifas macias. Café, padaria, empório, artesanato.
+  cores:
+    primaria: "#7c4a2d"
+    secundaria: "#a3b18a"
+    fundo: "#f5efe6"
+    texto: "#2b2118"
+  fontes:
+    titulos: "'Fraunces', Georgia, serif"
+    texto: "'Lora', Georgia, serif"
+  cantos: suaves
+  fundo: granulado
+retro:
+  nome: Retrô
+  descricao: Creme, vermelho e azul-marinho com letreiro anos 50. Hamburgueria, barbearia vintage, discos.
+  cores:
+    primaria: "#c1121f"
+    secundaria: "#003049"
+    fundo: "#fdf0d5"
+    texto: "#1d1d1d"
+  fontes:
+    titulos: "'Lobster', cursive"
+    texto: "'Work Sans', system-ui, sans-serif"
+  cantos: suaves
+  fundo: reticula
+cartaz:
+  nome: Cartaz
+  descricao: Papel claro com azul e laranja e títulos de cartaz. Eventos, shows, escolas de música.
+  cores:
+    primaria: "#1d4ed8"
+    secundaria: "#f97316"
+    fundo: "#f4f1ea"
+    texto: "#111827"
+  fontes:
+    titulos: "'Bebas Neue', Impact, sans-serif"
+    texto: "'DM Sans', system-ui, sans-serif"
+  cantos: retos
+  fundo: pontilhado
+oceano:
+  nome: Oceano
+  descricao: Azul-céu e turquesa com fonte arejada. Clínicas, odontologia, piscinas e limpeza.
+  cores:
+    primaria: "#0369a1"
+    secundaria: "#2dd4bf"
+    fundo: "#f0f9ff"
+    texto: "#0c1e2e"
+  fontes:
+    titulos: "'Sora', system-ui, sans-serif"
+    texto: "'DM Sans', system-ui, sans-serif"
+  cantos: suaves
+  fundo: vidro
+noturno:
+  nome: Noturno
+  descricao: Roxo-escuro com lilás e rosa, futurista. Baladas, música, cursos de tecnologia.
+  cores:
+    primaria: "#c084fc"
+    secundaria: "#f472b6"
+    fundo: "#120d1f"
+    texto: "#ede9fe"
+  fontes:
+    titulos: "'Unbounded', system-ui, sans-serif"
+    texto: "'Manrope', system-ui, sans-serif"
+  cantos: redondos
+  fundo: orbe
+corporativo:
+  nome: Corporativo
+  descricao: Branco, azul-petróleo e verde-água com serifa séria. Consultoria, contabilidade, engenharia.
+  cores:
+    primaria: "#0f4c81"
+    secundaria: "#4cb5ae"
+    fundo: "#ffffff"
+    texto: "#1e293b"
+  fontes:
+    titulos: "'Merriweather', Georgia, serif"
+    texto: "'Inter', system-ui, sans-serif"
+  cantos: suaves
+  fundo: contorno
+galeria:
+  nome: Galeria
+  descricao: Branco e preto com um laranja vivo e fonte experimental. Arte, design, arquitetura.
+  cores:
+    primaria: "#111111"
+    secundaria: "#ff5c39"
+    fundo: "#fafafa"
+    texto: "#111111"
+  fontes:
+    titulos: "'Syne', system-ui, sans-serif"
+    texto: "'Inter', system-ui, sans-serif"
+  cantos: retos
+  fundo: seda
+joalheria:
+  nome: Joalheria
+  descricao: Marfim, grafite e dourado com maiúsculas clássicas. Joias, relógios, noivas.
+  cores:
+    primaria: "#2f2a24"
+    secundaria: "#c6a15b"
+    fundo: "#fbf9f6"
+    texto: "#2a2622"
+  fontes:
+    titulos: "'Cinzel', Georgia, serif"
+    texto: "'Raleway', system-ui, sans-serif"
+  cantos: suaves
+  fundo: vazamento
+vintage:
+  nome: Vintage
+  descricao: Papel antigo com azul-ardósia e terracota, títulos de cartaz antigo. Antiquários, cafés, livrarias.
+  cores:
+    primaria: "#3d405b"
+    secundaria: "#e07a5f"
+    fundo: "#f3ead8"
+    texto: "#2b2b2b"
+  fontes:
+    titulos: "'Abril Fatface', Georgia, serif"
+    texto: "'Josefin Sans', system-ui, sans-serif"
+  cantos: suaves
+  fundo: granulado
+industrial:
+  nome: Industrial
+  descricao: Grafite com laranja e cinza-aço, letras grossas. Oficina, construção, marcenaria.
+  cores:
+    primaria: "#f97316"
+    secundaria: "#a1a1aa"
+    fundo: "#18181b"
+    texto: "#f4f4f5"
+  fontes:
+    titulos: "'Archivo Black', 'Arial Black', sans-serif"
+    texto: "'Inter', system-ui, sans-serif"
+  cantos: retos
+  fundo: metal

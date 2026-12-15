@@ -1,0 +1,263 @@
+# Gerador de textos (copy) por segmento, sem IA e sem gastar tokens: lib/sitemaker/textos.rb.
+# segmentos.<modelo>: fatos do tipo de negócio. tons.<tom>.<campo>: modelos de frase (várias variações).
+# Marcadores: {nome} {oferta} {Oferta} {promessa} {acao} {publico} {cidade} {em_cidade} (" em Campinas" ou nada).
+# palavras: usadas pelo briefing para descobrir o modelo (sem acento, minúsculas).
+segmentos:
+  academia:
+    palavras: [academia, musculacao, treino, crossfit, funcional, pilates, personal, spinning, fitness, ginastica]
+    oferta: musculação, funcional e aulas coletivas
+    promessa: com acompanhamento de professores do começo ao fim
+    acao: Agendar aula experimental
+    publico: quem quer treinar com segurança e ver resultado
+    diferenciais:
+    - {icone: "💪", titulo: Professores sempre por perto, texto: Ajuda na postura, na carga e no plano de treino.}
+    - {icone: "🕘", titulo: Horário estendido, texto: Treine cedo, no almoço ou à noite.}
+    - {icone: "📈", titulo: Avaliação física, texto: Acompanhe a evolução com números de verdade.}
+  advocacia:
+    palavras: [advocacia, advogado, advogada, escritorio de advocacia, juridico, direito, oab, trabalhista, previdenciario, divorcio]
+    oferta: orientação jurídica e defesa dos seus direitos
+    promessa: com linguagem clara e atendimento próximo
+    acao: Agendar consulta
+    publico: pessoas e empresas que precisam de segurança jurídica
+    diferenciais:
+    - {icone: "⚖️", titulo: Atuação dedicada, texto: Cada caso acompanhado de perto por quem conhece o assunto.}
+    - {icone: "💬", titulo: Sem juridiquês, texto: Explicamos cada passo em palavras simples.}
+    - {icone: "🔒", titulo: Sigilo total, texto: Suas informações tratadas com discrição e ética.}
+  agendamento:
+    palavras: [salao, salao de beleza, cabeleireiro, manicure, unhas, estetica, sobrancelha, cilios, maquiagem, studio de beleza, spa, massagem]
+    oferta: beleza e cuidado com hora marcada
+    promessa: sem fila e no horário que cabe na sua rotina
+    acao: Agendar horário
+    publico: quem quer se cuidar sem perder tempo
+    diferenciais:
+    - {icone: "📅", titulo: Agenda online, texto: Escolha o serviço, o dia e o horário em poucos cliques.}
+    - {icone: "✨", titulo: Profissionais experientes, texto: Atendimento caprichado do começo ao fim.}
+    - {icone: "🧴", titulo: Produtos de qualidade, texto: Cuidado com o seu cabelo, sua pele e suas unhas.}
+  barbearia:
+    palavras: [barbearia, barbeiro, barba, corte masculino, degrade, navalha]
+    oferta: corte, barba e cuidado masculino
+    promessa: com hora marcada e acabamento na régua
+    acao: Agendar horário
+    publico: quem não abre mão de estar bem alinhado
+    diferenciais:
+    - {icone: "💈", titulo: Barbeiros experientes, texto: Do clássico ao degradê, do jeito que você pediu.}
+    - {icone: "⏱️", titulo: Sem espera, texto: Agende online e chegue só na hora de sentar.}
+    - {icone: "🍺", titulo: Ambiente de respeito, texto: Bom papo, boa música e café ou cerveja gelada.}
+  clinica:
+    palavras: [clinica, consultorio, medico, medica, dentista, odontologia, fisioterapia, psicologo, psicologa, nutricionista, saude, terapia, exame]
+    oferta: consultas e exames com atendimento humano
+    promessa: do agendamento ao retorno
+    acao: Agendar consulta
+    publico: você e sua família
+    diferenciais:
+    - {icone: "🩺", titulo: Equipe especializada, texto: Profissionais que escutam antes de indicar o tratamento.}
+    - {icone: "📅", titulo: Agendamento fácil, texto: Marque online e receba a confirmação.}
+    - {icone: "🤝", titulo: Atendimento acolhedor, texto: Tempo e atenção em cada consulta.}
+  confeitaria:
+    palavras: [confeitaria, doceria, doces, bolo, bolos, brigadeiro, torta, tortas, cupcake, docinhos, confeiteira, patisserie]
+    oferta: bolos, doces e tortas sob encomenda
+    promessa: feitos à mão com ingredientes de verdade
+    acao: Fazer encomenda
+    publico: quem quer celebrar com sabor
+    diferenciais:
+    - {icone: "🎂", titulo: Feito à mão, texto: Cada encomenda preparada com calma e capricho.}
+    - {icone: "🍫", titulo: Ingredientes de verdade, texto: Chocolate nobre, manteiga e frutas frescas.}
+    - {icone: "🚚", titulo: Retirada ou entrega, texto: Escolha o que for melhor para a sua festa.}
+  delivery:
+    palavras: [delivery, pizzaria, pizza, hamburguer, hamburgueria, burger, lanchonete, lanche, acai, sushi, marmita, marmitaria]
+    oferta: comida quentinha com entrega rápida
+    promessa: do forno direto para a sua porta
+    acao: Pedir agora
+    publico: quem está com fome agora
+    diferenciais:
+    - {icone: "🛵", titulo: Entrega rápida, texto: Seu pedido sai quentinho e chega rápido.}
+    - {icone: "📱", titulo: Pedido pelo site, texto: Monte o pedido e acompanhe em tempo real.}
+    - {icone: "🔥", titulo: Feito na hora, texto: Ingredientes frescos e preparo na hora do pedido.}
+  escola:
+    palavras: [escola, curso de idiomas, ingles, espanhol, idiomas, reforco escolar, aulas particulares, colegio, educacao infantil, musica, aula de musica]
+    oferta: aulas em turmas pequenas para todas as idades
+    promessa: com professores que acompanham cada aluno
+    acao: Agendar aula experimental
+    publico: crianças, jovens e adultos que querem aprender de verdade
+    diferenciais:
+    - {icone: "👩‍🏫", titulo: Turmas pequenas, texto: Mais atenção para cada aluno.}
+    - {icone: "🎯", titulo: Método prático, texto: Aprendizado aplicado desde a primeira aula.}
+    - {icone: "📊", titulo: Acompanhamento, texto: Relatórios de evolução para alunos e famílias.}
+  eventos:
+    palavras: [eventos, espaco de eventos, salao de festas, casamento, buffet, festa, formatura, cerimonial, decoracao de festas, chacara]
+    oferta: espaço e estrutura completa para o seu evento
+    promessa: com cuidado em cada detalhe
+    acao: Pedir orçamento
+    publico: quem quer celebrar sem preocupação
+    diferenciais:
+    - {icone: "🎉", titulo: Tudo em um lugar, texto: Espaço, buffet e decoração num pacote só.}
+    - {icone: "📋", titulo: Planejamento junto com você, texto: Do primeiro contato ao último convidado.}
+    - {icone: "🌿", titulo: Ambiente encantador, texto: Cenário pronto para fotos inesquecíveis.}
+  fotografo:
+    palavras: [fotografo, fotografa, fotografia, ensaio, ensaio fotografico, filmagem, videomaker, estudio fotografico]
+    oferta: fotografia de casamentos, ensaios e marcas
+    promessa: com imagens naturais que contam a sua história
+    acao: Pedir orçamento
+    publico: quem quer guardar momentos com verdade
+    diferenciais:
+    - {icone: "📷", titulo: Olhar autoral, texto: Fotos naturais, sem poses forçadas.}
+    - {icone: "🎞️", titulo: Edição caprichada, texto: Tratamento cuidadoso em cada imagem.}
+    - {icone: "📦", titulo: Entrega no prazo, texto: Galeria online pronta para compartilhar.}
+  imobiliaria:
+    palavras: [imobiliaria, corretor, corretora, imoveis, imovel, apartamento, aluguel, venda de casas, loteamento]
+    oferta: casas e apartamentos para comprar ou alugar
+    promessa: com corretor ao seu lado do começo ao fim
+    acao: Ver imóveis
+    publico: quem procura o lugar certo para viver ou investir
+    diferenciais:
+    - {icone: "🏡", titulo: Imóveis selecionados, texto: Opções conferidas e com documentação em dia.}
+    - {icone: "🤝", titulo: Atendimento próximo, texto: Um corretor acompanha você em cada visita.}
+    - {icone: "📄", titulo: Sem burocracia, texto: Ajudamos com contrato, financiamento e chaves.}
+  infoproduto:
+    palavras: [curso online, infoproduto, mentoria, ebook, area de membros, treinamento online, aulas online]
+    oferta: cursos online práticos com acesso imediato
+    promessa: para aprender no seu ritmo
+    acao: Começar agora
+    publico: quem quer aprender algo novo sem sair de casa
+    diferenciais:
+    - {icone: "🎥", titulo: Aulas em vídeo, texto: Assista quando e onde quiser.}
+    - {icone: "⚡", titulo: Acesso imediato, texto: Liberado assim que o pagamento é confirmado.}
+    - {icone: "🧭", titulo: Passo a passo, texto: Conteúdo organizado do básico ao avançado.}
+  institucional:
+    palavras: [empresa, consultoria, servicos, agencia, prestadora de servicos, industria, assessoria, contabilidade, engenharia, arquitetura]
+    oferta: soluções sob medida para o seu negócio
+    promessa: com atendimento próximo e resultado claro
+    acao: Falar com a equipe
+    publico: empresas que querem crescer com segurança
+    diferenciais:
+    - {icone: "🎯", titulo: Sob medida, texto: Cada projeto pensado para a sua realidade.}
+    - {icone: "🤝", titulo: Parceria de verdade, texto: Acompanhamento do início ao fim.}
+    - {icone: "📈", titulo: Resultados medidos, texto: Metas claras e relatórios simples.}
+  loja:
+    palavras: [loja, loja online, ecommerce, e-commerce, produtos, vender online, presentes, artesanato, cosmeticos, eletronicos]
+    oferta: produtos selecionados com entrega para todo o Brasil
+    promessa: com compra simples e segura
+    acao: Ver produtos
+    publico: quem gosta de comprar bem e sem complicação
+    diferenciais:
+    - {icone: "🛍️", titulo: Seleção cuidadosa, texto: Só produtos que a gente usaria.}
+    - {icone: "💳", titulo: Pagamento por Pix, texto: Rápido, seguro e sem taxa.}
+    - {icone: "📦", titulo: Entrega para todo o Brasil, texto: Acompanhe o pedido até chegar.}
+  moda:
+    palavras: [moda, boutique, roupas, vestuario, brecho, moda feminina, moda masculina, acessorios, semijoias, joias, calcados]
+    oferta: peças atemporais para o dia a dia
+    promessa: com tecidos de qualidade e caimento perfeito
+    acao: Ver coleção
+    publico: quem se veste com personalidade
+    diferenciais:
+    - {icone: "👗", titulo: Peças atemporais, texto: Para usar muito e por muito tempo.}
+    - {icone: "🧵", titulo: Tecidos de qualidade, texto: Linho, seda e algodão escolhidos a dedo.}
+    - {icone: "🔄", titulo: Troca fácil, texto: Não serviu? A gente troca sem burocracia.}
+  oficina:
+    palavras: [oficina, mecanica, mecanico, auto center, funilaria, borracharia, troca de oleo, alinhamento, autopecas, carro]
+    oferta: manutenção e revisão do seu carro
+    promessa: com preço claro e serviço garantido
+    acao: Agendar serviço
+    publico: quem quer o carro em dia e sem surpresa no orçamento
+    diferenciais:
+    - {icone: "🔧", titulo: Mecânicos experientes, texto: Diagnóstico certo antes de trocar qualquer peça.}
+    - {icone: "💲", titulo: Orçamento transparente, texto: Você aprova tudo antes do serviço.}
+    - {icone: "✅", titulo: Serviço garantido, texto: Garantia por escrito em peças e mão de obra.}
+  petshop:
+    palavras: [petshop, pet shop, banho e tosa, veterinario, veterinaria, hotelzinho, creche canina, cachorro, gato, pet]
+    oferta: banho, tosa e cuidado completo para o seu pet
+    promessa: com carinho de quem ama animais
+    acao: Agendar banho
+    publico: tutores que tratam o pet como família
+    diferenciais:
+    - {icone: "🐾", titulo: Carinho em primeiro lugar, texto: Equipe paciente e acostumada com todos os portes.}
+    - {icone: "🛁", titulo: Produtos seguros, texto: Shampoos e perfumes próprios para pets.}
+    - {icone: "🚐", titulo: Leva e traz, texto: Buscamos e entregamos o seu pet em casa.}
+  restaurante:
+    palavras: [restaurante, cantina, bistro, cafeteria, cafe, padaria, bar, churrascaria, comida caseira, self service, pizzaria tradicional]
+    oferta: comida de verdade, feita na hora
+    promessa: com ingredientes frescos e muito sabor
+    acao: Ver cardápio
+    publico: quem gosta de comer bem
+    diferenciais:
+    - {icone: "🍝", titulo: Feito na hora, texto: Pratos preparados no momento do pedido.}
+    - {icone: "🥬", titulo: Ingredientes frescos, texto: Comprados todos os dias de produtores locais.}
+    - {icone: "🏠", titulo: Ambiente acolhedor, texto: Lugar para comer bem e ficar à vontade.}
+
+# Tons: acolhedor (próximo, caloroso), profissional (direto, confiável), premium (sofisticado, poucas palavras).
+tons:
+  acolhedor:
+    slogan:
+    - "{Oferta} {promessa}"
+    - "Feito com carinho para {publico}"
+    hero_titulo:
+    - "{Oferta}{em_cidade}"
+    - "{nome}: {oferta}"
+    hero_subtitulo:
+    - "{Promessa}. Para {publico}."
+    - "Aqui você encontra {oferta}, {promessa}."
+    sobre_titulo:
+    - Nossa história
+    - Quem somos
+    sobre_texto:
+    - "{nome} nasceu da vontade de oferecer {oferta} para {publico}.\n\nCada detalhe é pensado para você se sentir em casa desde o primeiro contato."
+    - "Somos {nome}{em_cidade}. Trabalhamos com {oferta}, {promessa}.\n\nNosso jeito é simples: ouvir você, cuidar de cada detalhe e entregar o que combinamos."
+    cta_titulo:
+    - Vamos conversar?
+    - Bora começar?
+    cta_texto:
+    - "Fale com a gente e descubra como é fácil. Respondemos rapidinho."
+    - "Chame no WhatsApp ou use o botão abaixo. Vai ser um prazer atender você."
+    descricao:
+    - "{nome}{em_cidade}: {oferta}, {promessa}. Fale com a gente pelo site ou WhatsApp."
+    - "{Oferta}{em_cidade} {promessa}. Conheça {nome} e fale com a gente pelo site."
+  profissional:
+    slogan:
+    - "{Oferta} {promessa}"
+    - "{Oferta}, do jeito certo"
+    hero_titulo:
+    - "{Oferta}{em_cidade}"
+    - "{nome}: {oferta}"
+    hero_subtitulo:
+    - "{Promessa}. Atendimento para {publico}."
+    - "Experiência, organização e transparência em {oferta}."
+    sobre_titulo:
+    - Sobre nós
+    - Como trabalhamos
+    sobre_texto:
+    - "{nome} atua com {oferta}{em_cidade}, {promessa}.\n\nNosso compromisso é atender {publico} com prazos claros, comunicação direta e qualidade em cada entrega."
+    - "Trabalhamos com {oferta}. Cada atendimento segue um processo claro, {promessa}.\n\nO resultado é mais segurança e tranquilidade para {publico}."
+    cta_titulo:
+    - Fale com a nossa equipe
+    - Pronto para começar?
+    cta_texto:
+    - "Entre em contato e receba um atendimento rápido e objetivo."
+    - "Tire suas dúvidas com a nossa equipe e veja a melhor opção para você."
+    descricao:
+    - "{nome}{em_cidade}: {oferta} {promessa}. Atendimento rápido pelo site e WhatsApp."
+    - "{Oferta}{em_cidade} {promessa}. Conheça {nome} e entre em contato online."
+  premium:
+    slogan:
+    - "{Oferta}, em outro nível"
+    - "Excelência em {oferta}"
+    hero_titulo:
+    - "{nome}"
+    - "Excelência em {oferta}"
+    hero_subtitulo:
+    - "{Oferta}{em_cidade}, {promessa}. Uma experiência pensada nos mínimos detalhes."
+    - "Pensado para {publico}, com o cuidado que você merece."
+    sobre_titulo:
+    - "{nome}"
+    - Nossa essência
+    sobre_texto:
+    - "Em {nome}, tratamos {oferta} com rigor e sensibilidade.\n\nCada escolha, do primeiro contato à entrega, existe para oferecer uma experiência à altura de {publico}."
+    - "Acreditamos que os detalhes fazem a diferença. Por isso trabalhamos com {oferta} {promessa}.\n\nUma experiência exclusiva{em_cidade}."
+    cta_titulo:
+    - Reserve o seu momento
+    - Uma experiência exclusiva espera por você
+    cta_texto:
+    - "Entre em contato e receba um atendimento personalizado."
+    - "Fale com a nossa equipe e descubra o que preparamos para você."
+    descricao:
+    - "{nome}{em_cidade}: excelência em {oferta}, {promessa}. Uma experiência exclusiva do início ao fim."
+    - "{Oferta}{em_cidade} com sofisticação e cuidado em cada detalhe. Conheça {nome}."
