@@ -60,6 +60,4 @@ ruby bin/rails test
 
 Mudanças em `base/` valem para novos sites. Para atualizar um site existente, simule primeiro com `ruby bin/sitemaker atualizar <site> --simular`.
 
-## Sobre este pacote
 
-Este ZIP contém o código do gerador, pronto para extrair e enviar ao GitHub. Sites de clientes, bancos locais, uploads, backups, credenciais, dependências instaladas e executáveis do instalador não estão incluídos. O ZIP de um site publicado é gerado separadamente pelo comando `exportar`.
